@@ -1,0 +1,6 @@
+{
+  "name": "menorca-meteo-api",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Cloudflare Worker - API proxy for Menorca weather data (Meteoclimatic, AEMET)"
+}

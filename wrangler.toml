@@ -1,0 +1,6 @@
+name = "menorca-meteo-api"
+main = "src/index.js"
+compatibility_date = "2024-01-01"
+
+# AEMET API key - configure with: wrangler secret put AEMET_API_KEY
+# Get your free key at: https://opendata.aemet.es/centrodedescargas/altaUsuario
